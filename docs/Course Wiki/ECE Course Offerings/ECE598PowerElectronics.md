@@ -2,88 +2,62 @@
 tags:
 - POWER ELECTRONICS CONTROL
 ---
-# ECE551
+# ECE498/598AB3
 
-ECE551 (Digital Signal Processing II) is a 4-credit-hour graduate course. It is offered in the fall only.
+ECE498/598AB# (Power Electronics Control) is a 4-credit-hour graduate course. It is offered only in the spring biannually.
 
 ## Content Covered
+- state space modeling
+- small signal modeling
+- average-value modeling
+- canonical circuit model
+- Bode plots & nyquist plots
+- Different types of controllers
+- Input filters
+- voltage mode control
+- current mode control
+- PLL control
 
-- All-Pass Systems and Minimum-Phase Systems
-- Group Delay and Minimum Energy Delay
-- Signal Modelling and System Identification
-- Pade's, Prony's, Shank's Methods
-- Linear Predictive Modelling
-- Multichannel Sampling by Papoulis
-- Digital Rate Conversion
-- Multi-rate Signal Processing
-- Noble Identities and Polyphase Representation
-- Multi-rate Digital Filter Bank
-- 2-Channel Multi-rate Filter Bank
-- Quadrature Mirror Filters (QMF)
-- Conjugate Quadrature Filters (CQF)
-- Time-frequency analysis and Uncertainty
-- Window Fourier transform (STFT and Wavelet Transform)
-- Wavelet Transform
-- Harr wavelet Design and Daubechies wavelets
-- Random Signals
-- ARMR Model
-- Yule-Walker Equation
-- Levinson-Durbin Algorithm and Lattice Structure
-- Direct Form I, Direct Form II and Lattice Form
-- Optimal Forward / Backward Linear Prediction
-- Adaptive Filtering: Wiener Filter and Its Applications
-- LMS Algorithm by Bernard Widrow
-- SVD-Based Linear Predictive Modelling
-- PCA, ICA, CCA
-
-This course goes over a wide list of specific signal processing topics that are loosely to relatively related. The course starts out with review of [ECE310](ECE310.md) topics, specifically the Linear Time-Invariant (LTI) / Linear Shift-Invariant (LSI) systems. The course then splits off into different specialized subtopics in signal processing. This course heavily goes into the proofs of those concepts and the history behind where they arise from. It is quite hypothetical in framework and mostly focuses on how modern signal processing has gotten to this state. The course provides a swiss army knife of skills for those going into signal processing. 
+This course educates students in the detailed modeling, average-value modeling, thermal considerations, and control design of power electronic converters. Part 1 addresses energy storage and switch components and modeling techniques in major classes of power converters. Detailed and average-value modeling and control concepts are presented. Part 2 focuses on PWM strategies, controller designs, and their control impact. Part 3 considers grid-tied applications and nonlinear control methods for power converters. This course brings power electronics, control systems, and in-lab experiments together to provide real-world power electronics control experience to studensts. 
 
 ## Prerequisites
 
-- [ECE310](ECE310.md)
+- [ECE464](ECE464.md)
 
-[ECE310](ECE310.md) is an official prerequisite of the class as it is needed to understand topics such as LTI, up/down sampling, and A/D and D/A systems which are the basis for more advanced topics. The professor will provide deeper intuition into these concepts when they come about. This helps in refreshing these ideas.
+[ECE464](ECE464.md) is an official prerequisite of the class as it is needed to understand power electronics topics. 
 
-- [ECE313](ECE313.md)
+- [ECE486](ECE486.md)
 
-[ECE313](ECE313.md) is an official prerequisite of this class since noise in signals is introduced in this class. However, the course is not too heavy on probability and statistics.
+[ECE486](ECE313.md) is a recommended prerequisite of this class since control systems is a main focus of this course and having already taking this class will help you fully appreciate how it is used to control power electronics and understand the design process beter. However, the professor will provide a review of these concepts when they come about. 
 
-- [ECE534] (ECE534.md)
+- [ECE469](ECE469.md)
 
-While [ECE534] (ECE534.md) is not an official prerequisite it is quite useful for understanding concepts such as autocorrelation that come up in class quite often.
+While [ECE469](ECE469.md) is not an official prerequisite, it will be useful for navigating the power equipment in the lab.
 
 ## When to Take it
 
-Take this course if you have a high interest in digital signal processing (DSP). DSP is also important in fields such as control systems, computer vision, and machine learning. This course is for those who know they strongly want to study or research signal processing.
+Take this course if you have a high interest in power electronics. 
 
 ## Course Structure
 
-This course has around weekly homeworks, two midterms, one final, and a small individual project component. 
+This course has around biweekly homework assignments or prelabs, two midterms, one final project, and an individual final report. 
 
-As of Fall 2025, this course's midterms and final questions are not the most difficult as quite a few questions come directly or are slightly altered from homework problems. 
-
-The homeworks are quite difficult and require students to read the textbook to understand and ingest the material a bit more than just lecture does.
+Students work in pairs during the lab sessions and final projects. However, the final report is written individually.
 
 ## Instructors
 
-Professor Liang has taught this course for 4 years. He is energetic and really enjoys discussing the big picture of where each concept fits in the signal processing schema. He encourages students to develop problem formulation skills useful in the new-age of AI. Lectures are not recorded and only done on the blackboard, so lecture attendance is essential.
+Professor Banerjee has taught this class on two different iterations. He is a exceptional lecturer and very knowledgable in the field of power electronics.
 
 ## Course Tips
-As of Fall 2026, course lecture notes are provided as additional lecture revision material.
-
-Go to lecture for this course, then read the notes and textbooks. Liang teaches quite fast and goes over many topics so being able to take notes is essential. Homeworks are extremely useful for doing well on tests, so do the homework!!
+Start the prelabs early and go to office hours!! Since this class focuses on hardware implementation of control systems, even those who have all the prerequisites, may struggle if not familiar with hardware used in the lab or hardware design in general.
 
 ## Life After
 
-Student after taking this course will most likely go into industry in signal processing for do research in the field.
+Student after taking this course will most likely go into industry in power electronics for do research in the field.
 
 ## Infamous Topics
 
-- Linear prediction is quite a struggle and understanding the nuances between how each of the methods work is difficult.
-- Yule-Walker and Levinson-Durbin are not too difficult in themselves, but applying them in signal processing gets very heavy in the math which can be seen are qutie difficult.
-  
-## Resources
+This class follows the contents in the part II of this textbook closely. 
+https://scholar.google.com/citations?view_op=view_citation&hl=en&user=97xFEH0AAAAJ&citation_for_view=97xFEH0AAAAJ:ZeXyd9-uunAC
 
-This textbook quite helpful in understanding this class.
-- [A.V. Oppenheim, R.W. Shafer, and J. R. Buck, Discrete-Time Signal Processing, Prentice-Hall, 1999](https://courses.grainger.illinois.edu/ECE551/fa2025/secure/Discrete_Time_Signal_Processing_2.pdf)
 
