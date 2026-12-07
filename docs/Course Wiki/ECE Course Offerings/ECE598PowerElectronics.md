@@ -3,39 +3,13 @@ tags:
 - Power
 - Control systems
 ---
-# ECE551
+# ECE598 (Power Electronics)
 
-ECE551 (Digital Signal Processing II) is a 4-credit-hour graduate course. It is offered in the fall only.
+ECE598 (Power Electronics) is a X-credit-hour graduate course. It is offered in the fall only. This page is a placeholder so don't pay attention to any of this.
 
 ## Content Covered
 
-- All-Pass Systems and Minimum-Phase Systems
-- Group Delay and Minimum Energy Delay
-- Signal Modelling and System Identification
-- Pade's, Prony's, Shank's Methods
-- Linear Predictive Modelling
-- Multichannel Sampling by Papoulis
-- Digital Rate Conversion
-- Multi-rate Signal Processing
-- Noble Identities and Polyphase Representation
-- Multi-rate Digital Filter Bank
-- 2-Channel Multi-rate Filter Bank
-- Quadrature Mirror Filters (QMF)
-- Conjugate Quadrature Filters (CQF)
-- Time-frequency analysis and Uncertainty
-- Window Fourier transform (STFT and Wavelet Transform)
-- Wavelet Transform
-- Harr wavelet Design and Daubechies wavelets
-- Random Signals
-- ARMR Model
-- Yule-Walker Equation
-- Levinson-Durbin Algorithm and Lattice Structure
-- Direct Form I, Direct Form II and Lattice Form
-- Optimal Forward / Backward Linear Prediction
-- Adaptive Filtering: Wiener Filter and Its Applications
-- LMS Algorithm by Bernard Widrow
-- SVD-Based Linear Predictive Modelling
-- PCA, ICA, CCA
+- folk
 
 This course goes over a wide list of specific signal processing topics that are loosely to relatively related. The course starts out with review of [ECE310](ECE310.md) topics, specifically the Linear Time-Invariant (LTI) / Linear Shift-Invariant (LSI) systems. The course then splits off into different specialized subtopics in signal processing. This course heavily goes into the proofs of those concepts and the history behind where they arise from. It is quite hypothetical in framework and mostly focuses on how modern signal processing has gotten to this state. The course provides a swiss army knife of skills for those going into signal processing. 
 
