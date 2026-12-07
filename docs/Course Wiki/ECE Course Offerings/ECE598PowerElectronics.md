@@ -1,6 +1,7 @@
 ---
 tags:
-- POWER ELECTRONICS CONTROL
+- Power
+- Control systems
 ---
 # ECE551
 
