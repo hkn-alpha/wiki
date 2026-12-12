@@ -4,7 +4,7 @@ tags:
 ---
 # ECE498/598AB3
 
-ECE498/598AB# (Power Electronics Control) is a 4-credit-hour graduate course. It is offered only in the spring biannually.
+ECE498/598AB3 (Power Electronics Control) is a 4-credit-hour graduate course. It is offered only in the spring biannually.
 
 ## Content Covered
 - state space modeling
