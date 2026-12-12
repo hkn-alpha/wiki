@@ -1,6 +1,7 @@
 ---
 tags:
 - Power
+- Control
 ---
 # ECE598 (Power Electronics)
 
