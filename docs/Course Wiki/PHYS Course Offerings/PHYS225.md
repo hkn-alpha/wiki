@@ -10,14 +10,15 @@ PHYS225 (Relativity and Math Applications) is a 2-credit hour course that is req
 ## Content Covered
 
 - Lorentz transformation
-- Time dilation, length contraction
+- Time dilation, length contraction, rear clock ahead
 - Invariant interval
+- Taylor series, complex numbers, matrices, group theory
 - Relativistic energy, momentum, and force
 - Relativistic kinematics and dynamics
-- Doppler effect
+- Doppler effect, 4-vector
 - Vector calculus and applications to Maxwell’s equations
   
-PHYS225 begins with an introduction to special relativity and its extensive consequences to the field of physics.  Students will learn the Lorentz transformation and use it to derive the phenomena of time dilation and length contraction.  The concepts of the invariant interval and timelike and spacelike separation also follow from the Lorentz transformation.  The significance of special relativity in the field of mechanics is then covered, including the relativistic forms of energy, momentum, and force, along with the mass-energy equivalence.  The relativistic Doppler effect, which has important applications in the field of electromagnetics, is also covered.  
+PHYS225 begins with an introduction to special relativity and its extensive consequences to the field of physics.  Students will learn the Lorentz transformation and use it to derive the phenomena of time dilation and length contraction.  The concepts of the invariant interval and timelike and spacelike separation also follow from the Lorentz transformation.  The significance of special relativity in the field of mechanics is then covered, including the relativistic forms of energy, momentum, and force, which are often paired with 4-vectors, along with the mass-energy equivalence.  The relativistic Doppler effect, which has important applications in the field of electromagnetics, is also covered.  
 
 The course then moves on to some applications of mathematics to physics.  In this part of the course, students will review some vector calculus, including gradient, divergence, curl, line and surface integrals, the divergence theorem, and Stokes's theorem.  Using these concepts, they will be able to derive the relationship between the differential and integral forms of Maxwell’s equations.  Complex numbers are also reviewed, allowing for the introduction of the Fourier transform, a topic that has many applications in electrical engineering and physics, including in quantum mechanics.  Finally, students will then be able to examine the wave equation.  Throughout the course, various other math concepts relevant to physics will be covered, namely matrix multiplication, Taylor series, and vector fields.
 
@@ -33,19 +34,19 @@ Physics majors generally take PHYS225 within their first two years to be able to
 
 ## Course Structure
 
-PHYS225 holds only one lecture each week.  Attendance is required and is a significant portion of a student’s grade.  Unlike previous physics courses, PHYS225 does not use iClickers; instead, attendance is recorded with "one-minute papers", or short questions which must be answered at the beginning and end of each lecture.  In addition to the lectures, PHYS225 also has required discussion sections, which also meet weekly.  Much of the course material is taught in discussion.  Each of the discussion units contain reading materials along with several questions, which can be difficult to complete within the allotted time.  In discussion, students will derive many of the concepts covered in this course themselves, including the Lorentz factor and Einstein’s most famous equation, the mass-energy equivalence, E = mc²!  In lecture, the instructor will go over material that students are having trouble with and any topics that are important, but not covered in discussion.
+PHYS225 holds only one lecture each week.  Attendance is required and is a significant portion of a student’s grade.  Unlike previous physics courses, PHYS225 does not use iClickers; instead, attendance is recorded with "one-minute papers", or short questions which must be answered at the beginning and end of each lecture.  In lecture, the instructor will go over the material relevant for the homework and discussion assigned that week. However, since there is a lot of content to cover in only one lecture, the lectures can feel rushed and may not cover everything in the slides. In addition to the lectures, PHYS225 also has required discussion sections, which also meet weekly.  A decent amount of the course material is taught in discussion.  Each of the discussion units contain a problem set which can be done individually or in groups. The problem set contains many difficult problems, which can be difficult to complete within the allotted time.  In discussion, students will derive many of the concepts covered in this course themselves, including the Lorentz factor and Einstein’s most famous equation, the mass-energy equivalence, E = mc²!
 
-Homework is assigned every week.  The homework problems are hard and require quite a bit of thinking, so office hours can be very helpful, although they are often crowded.  It is highly recommended to work on homework in groups to understand the material.
+Homework is assigned every week.  The homework problems are hard and require quite a bit of thinking, so office hours can be very helpful, although they can be crowded.  It is highly recommended to work on homework in groups to understand the material.
 
 There is only one midterm in this course, which is held in class and is an hour long; working quickly is necessary to finish on time.  The final exam is 3 hours long and cumulative.
 
 ## Instructors
 
-In the past, this course has been taught by Professors Makins, Lamb, Wiss, Hooberman, and Schulte.  Recently, this course has been taught by Professor Kahn. 
+In the past, this course has been taught by Professors Makins, Lamb, Wiss, Hooberman, and Schulte.  Recently, this course has been taught by Dr. Koptieva. 
 
 ## Course Tips
 
-Special relativity has many consequences that are quite odd and unintuitive.  Most students find this course to be very difficult conceptually.  It is important to work through each discussion section problem set diligently, as this is where much of the material is introduced.  Reading and taking notes on the assigned readings from the textbook will also be useful for understanding the material.  To complete the homework assignments, it is highly recommended to work in groups and attend office hours.
+Special relativity has many consequences that are quite odd and unintuitive.  Most students find this course to be very difficult conceptually and in the number of different math concepts covered. It is important to work through each discussion section problem set diligently, as this is where a decent amount of the material is introduced.  Reading and taking notes on the assigned readings from the textbook will also be useful for understanding the material.  To complete the homework assignments, it is highly recommended to work in groups and attend office hours.
 
 ## Life After
 
