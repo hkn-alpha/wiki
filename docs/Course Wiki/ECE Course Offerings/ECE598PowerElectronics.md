@@ -1,7 +1,7 @@
 ---
 tags:
 - Power
-- Control
+- Control systems
 ---
 # ECE598 (Power Electronics)
 
