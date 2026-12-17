@@ -32,7 +32,7 @@ MATH416 is likely the first linear algebra course that will give you a basis in 
 
 ## When to Take It
 
-Students should take this course after recieving credit in [MATH347](MATH347.md) or MATH314 as it will allow you to have a greater understanding of the proof techniques used in the course.
+Students should take this course after recieving credit in [MATH314](MATH314.md) or MATH347 as it will allow you to have a greater understanding of the proof techniques used in the course.
 
 ## Course Structure
 Like a typical math class, this course has just 2/3 lectures during the week.
