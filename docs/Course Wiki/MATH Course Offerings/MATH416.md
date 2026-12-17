@@ -25,7 +25,7 @@ MATH416 is likely the first linear algebra course that will give you a basis in 
 
 ## Prerequisites
  - [MATH241](MATH241.md) 
- - one of [MATH347](MATH347.md) or MATH314
+ - one of [MATH314](MATH314.md) or MATH347 (phased out)  
  
 [MATH241](MATH221.md) is the only official prerequisite for this course, as the math department does not enforce strict prerequisites.
 
