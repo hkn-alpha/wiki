@@ -85,6 +85,8 @@ plugins:
         "Course Wiki/CS Course Offerings/CS438.md": "Course Wiki/ECE Course Offerings/ECE438.md"
         "Course Wiki/CS Course Offerings/CS434.md": "Course Wiki/ECE Course Offerings/ECE434.md"
         "Course Wiki/CS Course Offerings/CS450.md": "Course Wiki/ECE Course Offerings/ECE491.md"
+        "Course Wiki/MATH Course Offerings/MATH450.md": "Course Wiki/ECE Course Offerings/ECE491.md"
+        "Course Wiki/MATH Course Offerings/MATH362.md": "Course Wiki/ECE Course Offerings/ECE313.md"
 
 markdown_extensions:
   - footnotes
